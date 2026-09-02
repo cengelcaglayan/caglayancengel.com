@@ -1,0 +1,748 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Finans nedir? — Çağlayan Çengel</title>
+<meta name="description" content="Finans, mali müşavirlikten ayrı bir iştir. İşletmenizin önümüzdeki 12 ayı için gelir, gider, bütçe ve nakit akışı planlı mı? Yeşil, sarı, kırmızı — firmanız hangi renkte?">
+<link rel="canonical" href="https://caglayancengel.com/gizlilik.html">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#0F1C2E">
+<link rel="icon" href="logo.png">
+<link rel="preload" href="fonts/IBMPlexSans-400n-2.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/IBMPlexSans-400n-1.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/PlayfairDisplay-700n-17.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/PlayfairDisplay-700n-16.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="fonts.css">
+<style>
+:root{
+  --paper:#FBFAF6; --white:#fff; --band:#F4F1E9;
+  --navy:#0F1C2E; --body:#3D4857; --soft:#5A6472;
+  --gold:#C8A951; --goldink:#7A6220; --rule:#E4DED0; --yesil:#2F5D3A;
+  --maxw:1120px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{background:var(--paper);color:var(--body);font-family:'IBM Plex Sans',system-ui,sans-serif;
+  font-size:17.5px;line-height:1.75;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:'Playfair Display',Georgia,serif;font-weight:700;line-height:1.22;color:var(--navy)}
+a{color:var(--goldink)}
+strong{color:var(--navy);font-weight:600}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 26px}
+.narrow{max-width:760px;margin:0 auto;padding:0 26px}
+section{padding:56px 0}
+.kicker{font-size:12.5px;letter-spacing:2.1px;text-transform:uppercase;color:var(--goldink);font-weight:600;margin-bottom:11px}
+h2{font-size:23px;margin:38px 0 10px}
+h2:first-of-type{margin-top:0}
+p{margin-bottom:14px;max-width:68ch}
+ul{margin:0 0 16px 20px} li{margin-bottom:7px}
+.rule{width:40px;height:2px;background:var(--gold);margin:0 0 26px}
+
+.top{border-bottom:1px solid var(--rule);background:var(--white);position:sticky;top:0;z-index:50}
+.top .wrap{display:flex;align-items:center;gap:14px;padding:16px 26px}
+.top img{width:48px;height:48px;object-fit:contain}
+.top .nm{font-family:'Playfair Display',serif;font-weight:700;color:var(--navy);font-size:17px;letter-spacing:1.4px}
+.top .marka{display:flex;align-items:center;gap:14px;text-decoration:none;transition:opacity .2s ease}
+.top @media(hover:hover) and (pointer:fine){.marka:hover{opacity:.72}}
+.top .sp{flex:1}
+.top a{font-size:14.5px;color:var(--navy);text-decoration:none;border-bottom:1px solid var(--gold);padding:2px 0}
+
+.hero{background:var(--white);padding:56px 0 44px;border-bottom:1px solid var(--rule)}
+.h1{font-family:'Playfair Display',serif;font-weight:700;color:var(--navy);
+  font-size:clamp(27px,3.4vw,38px);line-height:1.15;max-width:22ch}
+.tarih{margin-top:14px;font-size:14.5px;color:var(--soft)}
+
+.ozet{background:#E4EDE6;border-left:3px solid var(--yesil);padding:18px 22px;margin:26px 0 6px;max-width:70ch}
+.ozet strong{color:var(--yesil)}
+.kutu{background:var(--band);border-left:2px solid var(--gold);padding:16px 20px;margin:18px 0;font-size:16px;max-width:70ch}
+
+footer{background:var(--navy);border-top:2px solid var(--gold);padding:30px 0 24px;color:rgba(255,255,255,.78)}
+.fbar{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.fbar img{width:40px;height:40px;object-fit:contain}
+.fmid{display:flex;flex-direction:column;line-height:1.35}
+.f-sl2{font-family:'Playfair Display',serif;font-style:italic;color:var(--goldink);font-size:13.5px;margin-top:5px}
+.f-nm{font-family:'Playfair Display',serif;font-weight:700;color:var(--goldink);font-size:16px;letter-spacing:2.4px}
+.f-rl{font-size:12px;letter-spacing:1.4px;text-transform:uppercase;color:var(--soft);margin-top:3px}
+.f-sl{font-family:'Playfair Display',serif;font-style:italic;color:var(--goldink);font-size:14.5px;margin:0 0 0 auto}
+.f-ml{margin-top:14px;font-size:14.5px}
+.f-ml a{color:var(--navy);text-decoration:none;border-bottom:1px solid var(--gold);padding:2px 0}
+.f-lg{margin-top:14px;padding-top:14px;border-top:1px solid var(--rule);font-size:12px;color:var(--soft);line-height:1.75}
+.f-yz{display:block;margin-top:9px}
+.f-yz a{color:inherit;text-decoration:none;border-bottom:1px solid var(--gold)}
+@media(max-width:820px){body{font-size:16.5px}section{padding:44px 0}.fbar .f-sl{margin:8px 0 0;width:100%}}
+
+.wa-top{display:inline-flex;align-items:center;gap:8px;background:#128C7E;color:#fff !important;
+  text-decoration:none;border:none !important;padding:10px 18px;border-radius:2px;
+  font-size:14.5px;font-weight:600;letter-spacing:.4px;transition:.2s;margin-left:14px}
+.wa-top:hover{background:#075E54}
+.wa-top svg{opacity:.95}
+@media(max-width:520px){.wa-top span{display:none}.wa-top{padding:10px 12px}}
+
+.basa{
+  position:fixed;right:22px;bottom:22px;z-index:60;width:46px;height:46px;
+  display:flex;align-items:center;justify-content:center;
+  background:var(--navy);color:#fff;border:0;border-radius:3px;cursor:pointer;
+  opacity:0;visibility:hidden;transform:translateY(8px);transition:.22s;
+  box-shadow:0 2px 10px rgba(15,28,46,.22)
+}
+.basa.gor{opacity:1;visibility:visible;transform:none}
+.basa:hover{background:var(--goldink)}
+.basa svg{width:17px;height:17px}
+@media(max-width:820px){.basa{bottom:76px;right:16px;width:42px;height:42px}}
+
+.mgrup{position:relative;display:flex;align-items:center}
+.altm{
+  position:absolute;top:calc(100% + 10px);left:50%;transform:translateX(-50%) translateY(-6px);
+  min-width:236px;background:var(--white);border:1px solid var(--rule);border-radius:3px;
+  box-shadow:0 6px 22px rgba(15,28,46,.13);padding:7px 0;z-index:70;
+  opacity:0;visibility:hidden;transition:.18s
+}
+@media(hover:hover) and (pointer:fine){.mgrup:hover .altm{opacity:1;visibility:visible;transform:translateX(-50%) translateY(0)}}
+.mgrup:focus-within .altm{opacity:1;visibility:visible;transform:translateX(-50%) translateY(0)}
+.altm::before{content:"";position:absolute;top:-10px;left:0;right:0;height:10px}
+.altm a{
+  display:block;padding:9px 18px;font-size:14.5px;color:var(--body);text-decoration:none;
+  border:0;white-space:nowrap;transition:.12s
+}
+.altm a:hover{background:var(--band);color:var(--navy)}
+.altm .altm-bas{
+  padding:5px 18px 9px;font-size:11px;letter-spacing:1.4px;text-transform:uppercase;
+  color:var(--goldink);font-weight:600;border-bottom:1px solid var(--rule);margin-bottom:5px
+}
+@media(max-width:1023px){.altm{display:none}}
+
+/* --- MOBIL MENU --- */
+.hmb{display:none;flex:0 0 auto;width:44px;height:44px;align-items:center;justify-content:center;
+  background:none;border:1px solid var(--rule);border-radius:3px;cursor:pointer;padding:0;margin-left:10px}
+.hmb span{display:block;width:19px;height:2px;background:var(--navy);position:relative;transition:.2s}
+.hmb span::before,.hmb span::after{content:"";position:absolute;left:0;width:19px;height:2px;background:var(--navy);transition:.2s}
+.hmb span::before{top:-6px} .hmb span::after{top:6px}
+.hmb.acik span{background:transparent}
+.hmb.acik span::before{transform:rotate(45deg);top:0}
+.hmb.acik span::after{transform:rotate(-45deg);top:0}
+.mpanel{
+  display:none;position:fixed;inset:0;z-index:90;background:var(--paper);
+  padding:78px 26px 30px;overflow-y:auto;-webkit-overflow-scrolling:touch
+}
+.mpanel.acik{display:block}
+.mpanel a{
+  display:block;padding:16px 0;font-family:'Playfair Display',Georgia,serif;font-size:21px;
+  color:var(--navy);text-decoration:none;border-bottom:1px solid var(--rule)
+}
+.mpanel .mp-bas{padding:22px 0 8px;font-size:11px;letter-spacing:1.6px;text-transform:uppercase;color:var(--goldink);font-weight:600}
+.mpanel .mp-arac{font-family:'IBM Plex Sans',sans-serif;font-size:16px;padding:12px 0;color:var(--body)}
+.mpanel .mp-wa{
+  display:flex;align-items:center;justify-content:center;gap:9px;margin-top:26px;padding:16px;
+  background:#128C7E;color:#fff;border:0;border-radius:3px;font-family:'IBM Plex Sans',sans-serif;
+  font-size:16px;font-weight:600
+}
+body.kilit{overflow:hidden}
+@media(max-width:1023px){.hmb{display:flex}.top .wrap>a:not(.wa-top):not(.marka),.top .wrap>.mgrup{display:none}}
+/* ---- 360px alti: ust cubuk sikismasin (320px'de hamburger tasiyordu) ---- */
+@media(max-width:380px){
+  .top .wrap{gap:9px;padding-left:16px;padding-right:16px}
+  .top .marka{gap:9px}
+  .top img{width:38px;height:38px}
+  .top .nm{font-size:14px;letter-spacing:.7px}
+  .wa-top{padding:9px 11px}
+  .hmb{width:40px;height:40px}
+}
+@media(max-width:340px){
+  .top .nm{display:none}
+}
+/* Marka bloğu lacivert zeminde (02.09.2026 · Çağlayan): altın yazı beyaz
+   üzerinde zayıf kalıyordu. Açık altın #E6C97A koyu zemin için, --goldink
+   ise açık zemin içindir — ikisi yer değiştirmez. */
+footer .f-nm,footer .f-sl2{color:#E6C97A}
+footer .f-rl{color:rgba(255,255,255,.58)}
+footer .f-ml a{color:#EDF1F6;border-bottom-color:var(--gold)}
+footer .f-ml{color:rgba(255,255,255,.55)}
+footer .f-lg{color:rgba(255,255,255,.52)}
+footer .f-yz a,footer a[href*="gizlilik"]{color:#E6C97A;border-bottom-color:var(--gold)}
+footer img{filter:none}
+.cta{margin-top:30px;display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+.btn{
+  display:inline-block;padding:17px 36px;font-size:15px;font-weight:600;
+  letter-spacing:.8px;text-decoration:none;border-radius:2px;transition:.2s
+}
+.btn-fill{background:var(--navy);color:#fff}
+.btn-line{border:1.5px solid var(--navy);color:var(--navy)}
+</style>
+<style>
+/* ================= HAREKET KATMANI v1 · 30.08.2026 ================= */
+/* JS calismazsa hicbiri uygulanmaz — icerik her hâlükârda gorunur. */
+
+/* okuma cubugu */
+#okuma{position:fixed;top:0;left:0;height:2px;width:0;z-index:200;pointer-events:none;
+  background:linear-gradient(90deg,#C8A951,#E6C97A);transition:width .12s linear}
+
+/* --- acilis: hero ogeleri kademeli belirir --- */
+.js-anim .hero .kicker,.js-anim .hero .h1,.js-anim .hero .sub,
+.js-anim .hero .pull,.js-anim .hero .ayrim,.js-anim .hero .cta,.js-anim .hero .proof,
+.js-anim .hero .rapor-ust,.js-anim .hero .r-kunye{
+  opacity:0;transform:translateY(15px);animation:acilis .75s cubic-bezier(.22,.61,.36,1) forwards}
+.js-anim .hero .kicker{animation-delay:.05s}
+.js-anim .hero .h1{animation-delay:.13s}
+.js-anim .hero .sub{animation-delay:.23s}
+.js-anim .hero .pull{animation-delay:.33s}
+.js-anim .hero .ayrim{animation-delay:.43s}
+.js-anim .hero .cta{animation-delay:.51s}
+.js-anim .hero .proof{animation-delay:.59s}
+@keyframes acilis{to{opacity:1;transform:none}}
+
+/* --- kaydirinca beliren bloklar --- */
+.js-anim .rv{opacity:0;transform:translateY(34px);
+  transition:opacity .8s cubic-bezier(.22,.61,.36,1),transform .8s cubic-bezier(.22,.61,.36,1)}
+.js-anim .rv.gor{opacity:1;transform:none}
+
+/* ic ogeler biraz daha kisa yoldan gelir */
+.js-anim .rv-ic{opacity:0;transform:translateY(24px);
+  transition:opacity .7s cubic-bezier(.22,.61,.36,1),transform .7s cubic-bezier(.22,.61,.36,1)}
+.js-anim .rv-ic.gor{opacity:1;transform:none}
+
+/* bolum cizgisi soldan acilir */
+.js-anim .rule{transform-origin:left center;transform:scaleX(0);
+  transition:transform .85s cubic-bezier(.22,.61,.36,1)}
+.js-anim .rule.gor{transform:scaleX(1)}
+
+/* gorsel olcek animasyonu kaldirildi — tasma ve katman artefakti yapiyordu */
+
+/* --- ust cubuk kaydirinca golgelenir --- */
+.js-anim .top{transition:box-shadow .3s ease,background-color .3s ease}
+.js-anim .top.kaydi{box-shadow:0 1px 18px rgba(15,28,46,.10)}
+
+/* --- kart yukselmesi --- */
+.js-anim .step,.js-anim .kart,.js-anim .cikti-kart,.js-anim .arac-kart{
+  transition:transform .28s cubic-bezier(.22,.61,.36,1),box-shadow .28s ease}
+@media (hover:hover){
+  .js-anim .step:hover,.js-anim .kart:hover,.js-anim .cikti-kart:hover,.js-anim .arac-kart:hover{
+    transform:translateY(-3px)}
+}
+
+/* --- hareket istemeyen kullanici: her sey durur --- */
+@media (prefers-reduced-motion:reduce){
+  .js-anim .hero .kicker,.js-anim .hero .h1,.js-anim .hero .sub,.js-anim .hero .pull,
+  .js-anim .hero .ayrim,.js-anim .hero .cta,.js-anim .hero .proof,
+  .js-anim .hero .rapor-ust,.js-anim .hero .r-kunye{animation:none;opacity:1;transform:none}
+  .js-anim .rv,.js-anim .rv.gor,.js-anim .rv-ic,.js-anim .rv-ic.gor{transition:none;opacity:1;transform:none}
+  .js-anim .rule{transform:none;transition:none}
+  .js-anim .rv img,.js-anim .rv-ic img,.js-anim .rv svg,.js-anim .rv-ic svg{transform:none;transition:none}
+  .js-anim .step,.js-anim .kart,.js-anim .cikti-kart,.js-anim .arac-kart{transition:none}
+  #okuma{display:none}
+}
+</style>
+  <link rel="apple-touch-icon" href="/logo.png">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Article",
+ "inLanguage": "tr-TR",
+ "headline": "Finans nedir? Mali müşavirlikten farkı ne?",
+ "description": "Finans ayrı bir iştir; mali müşavirlik beyanın mevzuata uygunluğuyla ilgilenir. İşletmenin önümüzdeki 12 ay için gelir, gider, bütçe, maliyet ve nakit akışı planı finansın konusudur.",
+ "author": {"@type": "Person", "name": "Çağlayan Çengel", "jobTitle": "Finansal Yönetim Danışmanı"},
+ "publisher": {"@type": "Person", "name": "Çağlayan Çengel"},
+ "url": "https://caglayancengel.com/finans-nedir.html"
+}
+</script>
+<style>
+.fn-hero{background:var(--white);padding:96px 0 44px;border-bottom:1px solid var(--rule)}
+.fn-hero .h1{max-width:20ch}
+.fn-hero .sub{max-width:64ch;margin-top:16px}
+.fn-b{padding:52px 0}
+.fn-b:nth-of-type(even){background:var(--paper)}
+.fn-b h2{max-width:26ch}
+.fn-b p{max-width:66ch}
+.renk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;
+  max-width:var(--maxw);margin:26px auto 0}
+.renk div{padding:20px 22px;border-radius:3px;background:var(--white);
+  border:1px solid var(--rule);border-top:4px solid}
+.renk .r-y{border-top-color:#2F7A4F}
+.renk .r-s{border-top-color:#C8A951}
+.renk .r-k{border-top-color:#A6402F}
+.renk b{display:block;font-size:15px;color:var(--navy);margin-bottom:7px}
+.renk span{font-size:14px;line-height:1.6;color:var(--body)}
+.fn-soru{max-width:var(--maxw);margin:24px auto 0;padding:0;list-style:none}
+.fn-soru li{padding:13px 0 13px 26px;border-bottom:1px solid var(--rule);
+  font-size:16.5px;line-height:1.6;color:var(--body);position:relative}
+.fn-soru li::before{content:"—";position:absolute;left:0;color:var(--gold)}
+.fn-vurgu{max-width:var(--maxw);margin:26px auto 0;padding:22px 26px;
+  background:var(--band);border-left:4px solid var(--gold);border-radius:3px}
+.fn-vurgu p{margin:0;font-size:17px;line-height:1.65;color:var(--navy)}
+.fn-saha{max-width:var(--maxw);margin:22px auto 0;display:grid;gap:16px}
+.fn-saha div{padding:20px 24px;background:var(--white);border:1px solid var(--rule);
+  border-radius:3px}
+.fn-saha q{display:block;font-family:'Playfair Display',Georgia,serif;font-size:19px;
+  line-height:1.5;color:var(--navy);font-style:italic;margin-bottom:9px}
+.fn-saha span{font-size:14.5px;line-height:1.6;color:var(--soft)}
+@media(max-width:820px){
+  .fn-hero{padding:64px 0 34px}
+  .renk{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+
+<div class="top">
+  <div class="wrap">
+    <a class="marka" href="/" aria-label="Ana sayfa — başa dön"><img src="logo.png" alt=""><span class="nm">ÇAĞLAYAN ÇENGEL</span></a>
+    <span class="sp"></span>
+
+    <a href="/#ne-yaparim">Ne yapıyorum</a><a href="finans-nedir.html" aria-current="page" style="color:var(--goldink)">Finans nedir</a>
+    <a href="/#olcut">Sizde var mı?</a><span class="mgrup"><a href="hesaplamalar.html">Hesaplamalar</a><div class="altm"><div class="altm-bas">Hesaplama araçları</div><a href="hesaplamalar.html#a4">Taksitli ticari kredi</a><a href="hesaplamalar.html#a5">Rotatif (BCH)</a><a href="hesaplamalar.html#a6">Spot kredi</a><a href="hesaplamalar.html#a7">Çek/senet iskonto</a><a href="hesaplamalar.html#a9">Faktoring</a><a href="hesaplamalar.html#a10">Eline geçen ne kadar</a><a href="hesaplamalar.html#a8">POS komisyonu</a><a href="hesaplamalar.html#a1">Bilanço teşhisi</a><a href="hesaplamalar.html#a2">Borç servisi · DSCR</a><a href="hesaplamalar.html#a3">Nakit döngüsü</a></div></span>
+    <a href="/#kimim">Hakkımda</a>
+    <a href="/#iletisim">İletişim</a>
+    <a class="wa-top" href="https://wa.me/905337619443" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true" style="flex:0 0 auto"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.06 2.88 1.21 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35M12.04 21.5h-.01a9.5 9.5 0 0 1-4.83-1.32l-.35-.21-3.59.94.96-3.5-.23-.36a9.46 9.46 0 0 1-1.45-5.06c0-5.23 4.27-9.49 9.51-9.49 2.54 0 4.92.99 6.71 2.78a9.42 9.42 0 0 1 2.78 6.72c0 5.23-4.27 9.5-9.5 9.5m8.08-17.58A11.42 11.42 0 0 0 12.04.5C5.75.5.63 5.61.63 11.9c0 2.01.53 3.98 1.53 5.71L.5 23.5l6.05-1.59a11.4 11.4 0 0 0 5.49 1.4h.01c6.28 0 11.4-5.11 11.4-11.4 0-3.05-1.19-5.91-3.34-8.07"/></svg><span>WhatsApp</span></a>
+  <button class="hmb" id="hmbBtn" aria-label="Menü" aria-expanded="false"><span></span></button></div>
+</div>
+
+<div class="mpanel" id="mpanel"><a href="/#ne-yaparim">Ne yapıyorum</a><a href="finans-nedir.html" aria-current="page" style="color:var(--goldink)">Finans nedir</a><a href="/#olcut">Sizde var mı?</a><a href="hesaplamalar.html">Hesaplamalar</a><a href="/#kimim">Hakkımda</a><a href="ornek-rapor.html">Örnek rapor</a><a href="/#iletisim">İletişim</a><div class="mp-bas">Hesaplama araçları</div><a class="mp-arac" href="hesaplamalar.html#a4">Taksitli ticari kredi</a><a class="mp-arac" href="hesaplamalar.html#a5">Rotatif (BCH)</a><a class="mp-arac" href="hesaplamalar.html#a6">Spot kredi</a><a class="mp-arac" href="hesaplamalar.html#a7">Çek/senet iskonto</a><a class="mp-arac" href="hesaplamalar.html#a9">Faktoring</a><a class="mp-arac" href="hesaplamalar.html#a10">Eline geçen ne kadar</a><a class="mp-arac" href="hesaplamalar.html#a8">POS komisyonu</a><a class="mp-arac" href="hesaplamalar.html#a1">Bilanço teşhisi</a><a class="mp-arac" href="hesaplamalar.html#a2">Borç servisi · DSCR</a><a class="mp-arac" href="hesaplamalar.html#a3">Nakit döngüsü</a><a class="mp-wa" href="https://wa.me/905337619443" target="_blank" rel="noopener">WhatsApp ile yazın</a></div>
+
+
+<header class="fn-hero"><div class="wrap">
+  <p class="kicker">Finans nedir?</p>
+  <h1 class="h1">İşletmeniz önümüzdeki 12 ayı taşıyacak mı?</h1>
+  <p class="sub">
+    Finans ayrı bir iştir; mali müşavirlikle karıştırılır, oysa ikisi farklı sorulara
+    cevap verir. Bu sayfa o farkı ve işletmenizin bugün hangi bantta durduğunu anlatıyor.
+  </p>
+</div></header>
+
+<section class="fn-b"><div class="wrap">
+  <p class="kicker">Önce şunu söyleyeyim</p>
+  <h2>Buraya kadar geldiyseniz, zaten çok şey başardınız.</h2>
+  <p>
+    Çoğu patron işini sıfırdan kurdu. Kendi parasıyla başladı, kendi kararlarıyla büyüttü,
+    kriz gördü, kur gördü, pandemi gördü ve ayakta kaldı. Bu küçümsenecek bir şey değil —
+    Türkiye'de bir işletmeyi on yıl yaşatmak başlı başına bir başarıdır.
+  </p>
+  <p>
+    Bu sayfa size “yanlış yapıyorsunuz” demek için yazılmadı. Tam tersi: yıllardır işe
+    yarayan bir düzenin, neden bugün aynı işi görmediğini anlatmak için yazıldı.
+  </p>
+</div></section>
+
+<section class="fn-b"><div class="wrap">
+  <p class="kicker">Ne değişti</p>
+  <h2>Alışkanlık iyi günde yürür; sistem kötü günde de yürür.</h2>
+  <p>
+    Son yıllarda nakit piyasadan çekildi. Enflasyon ve faiz yükseldi, vadeler kısaldı,
+    tahsilat uzadı. Rahat günlerde işe yarayan alışkanlıklar — “kasada para varsa iyiyiz”,
+    “mali müşavir bakıyor”, “bankayla ilişkimiz iyi” — bu şartlarda yetmiyor.
+  </p>
+  <p>
+    Sağlığını uzun süre ihmal eden bir insan gibi: bir şey kırılana kadar her şey normal
+    görünür. İşletmede de öyle. Ciro yerinde, satış var, kasa dönüyor — ama nakit döngüsü
+    uzamış, kredi maliyeti sessizce artmış, özkaynak erimiş olabilir.
+  </p>
+</div></section>
+
+<section class="fn-b"><div class="wrap">
+  <p class="kicker">Firmanızın rengi</p>
+  <h2>Hastanede yeşil, sarı, kırmızı alan vardır. İşletmede de öyle.</h2>
+  <p>
+    Danışman aramak çoğu firmada sarı ya da kırmızıya geçtikten sonra akla geliyor.
+    Oysa erken teşhis, hastalıkta olduğu gibi burada da her şeyi değiştiriyor.
+  </p>
+  <div class="renk">
+    <div class="r-y"><b>Yeşil</b><span>Nakit akışı planlı, borç servisi rahat karşılanıyor,
+      bütçe var ve tutuyor. Yapılacak iş: durumu korumak, maliyeti düşürmek, büyümeyi
+      finanse edecek yapıyı önceden kurmak.</span></div>
+    <div class="r-s"><b>Sarı</b><span>Firma kâr ediyor ama nakit sıkışık. Vade uyumsuzluğu,
+      artan finansman gideri, yenilenen krediler. Henüz sorun görünmüyor; bu, müdahale
+      için en verimli an.</span></div>
+    <div class="r-k"><b>Kırmızı</b><span>Ödeme takvimi tutmuyor, kredi çevrilerek yaşanıyor,
+      özkaynak eriyor. Bu noktada seçenekler azalır ve pahalılaşır — ama hâlâ vardır.</span></div>
+  </div>
+  <div class="fn-vurgu"><p>
+    Danışman, batmakta olan firmaya gelen kişi değildir. Bu işin en verimli olduğu an,
+    henüz her şeyin yolunda göründüğü andır — çünkü o an hâlâ seçeneğiniz vardır.
+  </p></div>
+</div></section>
+
+<section class="fn-b"><div class="wrap">
+  <p class="kicker">Ölçü</p>
+  <h2>İşletmeniz önümüzdeki 12 ayı taşıyacak mı?</h2>
+  <p>
+    İşletmenizi herkesten iyi siz tanıyorsunuz — mali müşavirinizden de, bankacınızdan da.
+    Aksayan yönleri de biliyorsunuz. Soru şu: bunlar ölçülmüş ve plana bağlanmış mı?
+  </p>
+  <ul class="fn-soru">
+    <li>Önümüzdeki 12 ayın <b>nakit akışı</b> çıkarılmış mı? Hangi ay hangi ödeme var, karşılığı nereden gelecek?</li>
+    <li><b>Gelir ve gider yönetimi</b> rakama bağlı mı, yoksa ay sonunda ortaya çıkan bir sonuç mu?</li>
+    <li><b>Bütçe ve maliyet</b> hesabı var mı? Hangi ürün, hangi şube, hangi müşteri gerçekte kazandırıyor?</li>
+    <li>Krediler <b>ne kadara mal oluyor</b> — teklifteki oran değil, ödenen gerçek maliyet?</li>
+    <li>Yeni bir <b>finansman ihtiyacı</b> doğduğunda hangi kapı açık? Limitler, teminatlar, Findeks kaydı hazır mı?</li>
+    <li>Bankaya gittiğinizde <b>dosyanız sizi anlatıyor</b> mu, yoksa bankacının yorumuna mı kalıyor?</li>
+  </ul>
+  <p style="margin-top:22px">
+    Bu soruların cevabı belliyse firma yeşildedir. Bir kısmına “bilmiyorum” deniyorsa,
+    firma sarıya geçmiş demektir — ve bu, kötü haber değil. Ölçülebilen şey yönetilebilir.
+  </p>
+</div></section>
+
+<section class="fn-b"><div class="wrap">
+  <p class="kicker">Sık karıştırılan</p>
+  <h2>Finans, mali müşavirlik değildir.</h2>
+  <p>
+    Mali müşavir firmanın <b>geçmişini</b> doğru tutar; sorumluluğu beyanın mevzuata
+    uygunluğudur. Kayıtlar düzgün, beyannameler zamanında, vergi doğru hesaplanmış olur.
+    Bu iş yapılmadan hiçbir şey yürümez.
+  </p>
+  <p>
+    Finans ise firmanın <b>önünü</b> yönetir: nakit ne zaman girecek, ne zaman çıkacak;
+    hangi borç hangi kaynakla ödenecek; büyüme neyle finanse edilecek; bankaya ne
+    anlatılacak. Aynı rakamlara bakar ama başka bir soru sorar.
+  </p>
+  <div class="fn-vurgu"><p>
+    Mali müşavir ile finans, et ile tırnak gibidir. Biri olmadan diğeri eksik kalır.
+    Türkiye'de çoğu KOBİ'de finans bölümü diye bir şey olmadığı için her iki iş de
+    mali müşavire yüklenir — ve ikincisi doğal olarak yapılamaz.
+  </p></div>
+</div></section>
+
+<section class="fn-b"><div class="wrap">
+  <p class="kicker">Sahadan</p>
+  <h2>Aynı cümleyi çok duyuyorum.</h2>
+  <div class="fn-saha">
+    <div>
+      <q>“İlk toplantıda anlattıklarınızı biz yeni anlıyoruz. O zaman dinleseydik bunları
+      yaşamazdık.”</q>
+      <span>Bir müşterim, birlikte çalışmaya başladıktan altı ay sonra. İlk görüşmede
+      konuşulan şeyler o gün soyut geliyordu; sıkışma yaşandıktan sonra somutlaştı.</span>
+    </div>
+    <div>
+      <q>“Size zaten durumu bozulmuş firmalar gelmiyor mu?”</q>
+      <span>Cevabı hayır. Bu çalışma en yüksek getiriyi, henüz sorun görünmeyen firmada
+      verir. Kırmızı banda geçmiş bir işletmede seçenekler azalır ve maliyetlenir —
+      yapılabilecek olan da genellikle daha pahalı bir çözüm olur.</span>
+    </div>
+    <div>
+      <q>“Bizim sistem tıkandı.”</q>
+      <span>Tıkanan çoğu zaman sistem değildir. Yıllardır işi yürüten düzen, ölçek
+      büyüdüğünde ve piyasa sıkıştığında yetmemeye başlar. Alışkanlık iyi günde yürür;
+      sistem kötü günde de yürür.</span>
+    </div>
+  </div>
+</div></section>
+
+<section class="fn-b"><div class="wrap">
+  <p class="kicker">Başlangıç</p>
+  <h2>Önce durumu konuşalım.</h2>
+  <p>
+    Firmanın ne iş yaptığını ve şu an hangi rakamın görünmediğini aktarmanız yeterli.
+    Bir görüşme, çoğu firmada önceliğin nerede olduğunu belirlemeye yeter.
+  </p>
+  <p>
+    Kendi rakamlarınızla başlamak isterseniz, sitedeki
+    <a href="hesaplamalar.html">on hesaplama aracı</a> firmanızın bankada nasıl göründüğünü
+    ölçüyor — <a href="hesaplamalar.html#a1">bilanço teşhisi</a> aracı sekiz oranın kaçının
+    banka bandının içinde olduğunu gösteriyor. Girdiğiniz rakamlar hiçbir yere gönderilmez.
+  </p>
+  <div class="cta" style="margin-top:26px">
+    <a class="btn btn-fill" href="/#iletisim">Görüşme talebi bırakın</a>
+    <a class="btn btn-line" href="hesaplamalar.html">Hesaplama araçları</a>
+  </div>
+</div></section>
+
+<footer>
+  <div class="wrap fbar">
+    <img src="logo.png" alt="Çağlayan Çengel logosu">
+    <div class="fmid">
+      <span class="f-nm">ÇAĞLAYAN ÇENGEL</span>
+      <span class="f-rl">Finansal Yönetim Danışmanı</span>
+      <span class="f-sl2">KOBİ'lere Güven Veren Finansal Rehberlik</span>
+    </div>
+  </div>
+  <div class="wrap f-ml">
+    <a href="tel:+905337619443"><svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true" style="vertical-align:-2px;margin-right:5px"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.24 11.4 11.4 0 0 0 3.6.58 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .57 3.6 1 1 0 0 1-.25 1z"/></svg>0533 761 94 43</a> &nbsp;·&nbsp;
+    <a href="https://wa.me/905337619443" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true" style="vertical-align:-2px;margin-right:5px"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.06 2.88 1.21 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35M12.04 21.5h-.01a9.5 9.5 0 0 1-4.83-1.32l-.35-.21-3.59.94.96-3.5-.23-.36a9.46 9.46 0 0 1-1.45-5.06c0-5.23 4.27-9.49 9.51-9.49 2.54 0 4.92.99 6.71 2.78a9.42 9.42 0 0 1 2.78 6.72c0 5.23-4.27 9.5-9.5 9.5m8.08-17.58A11.42 11.42 0 0 0 12.04.5C5.75.5.63 5.61.63 11.9c0 2.01.53 3.98 1.53 5.71L.5 23.5l6.05-1.59a11.4 11.4 0 0 0 5.49 1.4h.01c6.28 0 11.4-5.11 11.4-11.4 0-3.05-1.19-5.91-3.34-8.07"/></svg>WhatsApp</a> &nbsp;·&nbsp;
+    <a href="mailto:info&#64;caglayancengel&#46;com"><svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true" style="vertical-align:-2px;margin-right:5px"><path d="M4 4h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2m0 2v.4l8 5 8-5V6H4m16 12V8.75l-7.47 4.67a1 1 0 0 1-1.06 0L4 8.75V18h16"/></svg><span>info</span><span style="display:none">nospam</span><span>&#64;caglayancengel&#46;com</span></a> &nbsp;·&nbsp;
+    <a href="https://www.linkedin.com/in/caglayancengel/" rel="noopener me" target="_blank"><svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true" style="vertical-align:-2px;margin-right:5px"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05a3.74 3.74 0 0 1 3.37-1.85c3.6 0 4.27 2.37 4.27 5.46zM5.34 7.43a2.07 2.07 0 1 1 2.06-2.07 2.07 2.07 0 0 1-2.06 2.07M7.12 20.45H3.56V9h3.56zM22.22 0H1.77A1.75 1.75 0 0 0 0 1.73v20.54A1.75 1.75 0 0 0 1.77 24h20.45A1.76 1.76 0 0 0 24 22.27V1.73A1.76 1.76 0 0 0 22.22 0"/></svg>LinkedIn</a> &nbsp;·&nbsp;
+    <a href="https://www.instagram.com/finans_caglayancengel/" rel="noopener me" target="_blank"><svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true" style="vertical-align:-2px;margin-right:5px"><path d="M12 2.16c3.2 0 3.58.01 4.85.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.42.36 1.06.41 2.23.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.05 1.17-.25 1.8-.41 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.42.16-1.06.36-2.23.41-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-1.17-.05-1.8-.25-2.23-.41-.56-.22-.96-.48-1.38-.9-.42-.42-.68-.82-.9-1.38-.16-.42-.36-1.06-.41-2.23C2.17 15.58 2.16 15.2 2.16 12s.01-3.58.07-4.85c.05-1.17.25-1.8.41-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.16 1.06-.36 2.23-.41C8.42 2.17 8.8 2.16 12 2.16M12 0C8.74 0 8.33.01 7.05.07 5.78.13 4.9.33 4.14.63c-.79.3-1.46.72-2.12 1.38C1.36 2.67.94 3.34.63 4.14.33 4.9.13 5.78.07 7.05.01 8.33 0 8.74 0 12s.01 3.67.07 4.95c.06 1.27.26 2.15.56 2.91.3.79.72 1.46 1.38 2.12.66.66 1.33 1.08 2.12 1.38.76.3 1.64.5 2.91.56C8.33 23.99 8.74 24 12 24s3.67-.01 4.95-.07c1.27-.06 2.15-.26 2.91-.56.79-.3 1.46-.72 2.12-1.38.66-.66 1.08-1.33 1.38-2.12.3-.76.5-1.64.56-2.91.06-1.28.07-1.69.07-4.95s-.01-3.67-.07-4.95c-.06-1.27-.26-2.15-.56-2.91-.3-.79-.72-1.46-1.38-2.12C21.33 1.36 20.66.94 19.86.63c-.76-.3-1.64-.5-2.91-.56C15.67.01 15.26 0 12 0m0 5.84A6.16 6.16 0 1 0 18.16 12 6.16 6.16 0 0 0 12 5.84M12 16a4 4 0 1 1 4-4 4 4 0 0 1-4 4m7.85-10.4a1.44 1.44 0 1 1-1.44-1.44 1.44 1.44 0 0 1 1.44 1.44"/></svg>Instagram</a>
+  </div>
+<div class="wrap f-lg">
+    © 2026 Çağlayan Çengel · Bu sitedeki içerik genel bilgilendirme amaçlıdır;
+    yatırım danışmanlığı veya yatırım tavsiyesi niteliği taşımaz.
+    <span class="f-yz">Bu site, Çağlayan Çengel tarafından <a href="gizlilik.html#araclar">yapay zekâ destekli araçlarla</a> tasarlanmış ve yayına alınmıştır.</span>
+  </div>
+</footer>
+
+<button class="basa" id="basaDon" aria-label="Sayfa başına dön" title="Başa dön">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</button>
+
+
+<script>
+(function(){
+  const b=document.getElementById('basaDon'); if(!b) return;
+  function g(){ b.classList.toggle('gor', window.scrollY>520); }
+  window.addEventListener('scroll',g,{passive:true}); g();
+  b.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
+})();
+
+(function(){
+  const d=document.getElementById('hmbBtn'), p=document.getElementById('mpanel');
+  if(!d||!p) return;
+  d.addEventListener('click',()=>{
+    const a=p.classList.toggle('acik'); d.classList.toggle('acik',a);
+    document.body.classList.toggle('kilit',a); d.setAttribute('aria-expanded',a);
+  });
+  p.querySelectorAll('a').forEach(x=>x.addEventListener('click',()=>{
+    p.classList.remove('acik'); d.classList.remove('acik'); document.body.classList.remove('kilit');
+  }));
+})();
+</script>
+<script>
+/* ============ HAREKET KATMANI v1 · 30.08.2026 · dis bagimlilik yok ============ */
+(function(){
+  var kok=document.documentElement;
+  var azHareket=window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches;
+  if(!('IntersectionObserver' in window)) return;   /* eski tarayici: icerik acik kalir */
+
+  /* Sekme arka planda acildiysa animasyon donar ve icerik gizli kalir.
+     Onun icin kurulum, sayfa gercekten gorunur olana kadar ertelenir. */
+  if(document.visibilityState!=='visible'){
+    document.addEventListener('visibilitychange',function f(){
+      if(document.visibilityState==='visible'){ document.removeEventListener('visibilitychange',f); kur(); }
+    });
+    return;
+  }
+  kur();
+
+  function kur(){
+  kok.classList.add('js-anim');
+  if(azHareket) return;                             /* CSS zaten hepsini durduruyor */
+
+  /* --- 1 · okuma cubugu --- */
+  var bar=document.createElement('div'); bar.id='okuma'; document.body.appendChild(bar);
+  var nav=document.querySelector('.top');
+  function ustOlc(){ if(nav) kok.style.setProperty('--ust', Math.round(nav.getBoundingClientRect().height)+'px'); }
+  ustOlc(); addEventListener('resize',ustOlc,{passive:true});
+  var bekle=false;
+  function cizgi(){
+    var h=document.documentElement.scrollHeight-window.innerHeight;
+    var y=window.pageYOffset||document.documentElement.scrollTop;
+    bar.style.width=(h>0?Math.min(100,y/h*100):0)+'%';
+    if(nav){ nav.classList.toggle('kaydi', y>10); }
+    /* Sayfa dibinde kalan ogeler bir daha kaydirilamadigi icin gozlemciye takilmaz
+       ve gizli kalirdi (alt bilgi boyle kaybolmustu). Dipte kalanlar zorla acilir. */
+    if(h-y<160){
+      var kalan=document.querySelectorAll('.rv:not(.gor),.rv-ic:not(.gor)');
+      for(var i=0;i<kalan.length;i++){
+        var rr=kalan[i].getBoundingClientRect();
+        if(rr.top<window.innerHeight) kalan[i].classList.add('gor');
+      }
+    }
+    bekle=false;
+  }
+  addEventListener('scroll',function(){ if(!bekle){ bekle=true; requestAnimationFrame(cizgi); } },{passive:true});
+  cizgi();
+
+  /* --- 2 · kaydirinca beliren bloklar --- */
+  /* Alt bilgi kapsam DISI: sayfa dibinde kaldigi icin gozlemciye takilmiyor,
+     icerik gizli kaliyordu. Footer daima gorunur durur. */
+  var kaplar=document.querySelectorAll('section > .wrap, section > .narrow, main > .wrap, main > .narrow');
+  var hedefler=[];
+
+  function isaretle(el,sinif,sira){
+    el.classList.add(sinif);
+    el.style.transitionDelay=(Math.min(sira,10)*85)+'ms';
+    hedefler.push(el);
+  }
+
+  /* Uzun bir blok, ucu ekrana girer girmez tetiklenir; kullanici oraya varana kadar
+     animasyon coktan biter ve bolum "sabit duruyor" gorunur. Bu yuzden ekranin
+     yarisindan uzun bloklar ve tekrarli kardesler ozyinelemeli parcalanir. */
+  function bol(el,derinlik,sira){
+    var p=getComputedStyle(el).position;
+    if(p==='sticky'||p==='fixed'||p==='-webkit-sticky') return;   /* sticky bozulmasin */
+    /* tablo ve grafigin KENDISI butun kalir — transform ic yerlesimlerini bozar.
+       Ama kardeslerinin bolunmesine engel degildir. */
+    var t=String(el.tagName).toLowerCase();
+    if(t==='svg'||t==='table'||t==='thead'||t==='tbody'||t==='tr'||t==='td'||t==='th'){
+      if(t==='svg'||t==='table') isaretle(el,'rv-ic',sira);
+      return;
+    }
+
+    var cocuk=[];
+    Array.prototype.forEach.call(el.children,function(c){
+      if(c.nodeType===1 && getComputedStyle(c).display!=='none') cocuk.push(c);
+    });
+    var uzun = el.getBoundingClientRect().height > window.innerHeight*0.30;
+    var tekrarli = cocuk.length>=2 && cocuk.length<=14 &&
+                   cocuk.every(function(c){return c.tagName===cocuk[0].tagName});
+    var ustDuzey = derinlik===0 && cocuk.length>=2;   /* bolum ici ilk seviye daima acilir */
+
+    /* tablo veya grafik iceren blok bolunmez — ic yerlesimi transformdan bozulur */
+    if(derinlik<4 && cocuk.length>=2 && (ustDuzey||uzun||tekrarli)){
+      el.classList.add('rv-kap');
+      cocuk.forEach(function(c,j){ bol(c,derinlik+1,j); });
+      return;
+    }
+    isaretle(el, derinlik===0?'rv':'rv-ic', sira);
+  }
+
+  kaplar.forEach(function(kap){
+    var ust=[];
+    Array.prototype.forEach.call(kap.children,function(c){ if(c.nodeType===1) ust.push(c); });
+    ust.forEach(function(el,i){ bol(el,0,i); });
+  });
+
+  /* bolum cizgileri de kendi basina acilir */
+  document.querySelectorAll('.rule').forEach(function(el){ hedefler.push(el); });
+  var io=new IntersectionObserver(function(giris){
+    giris.forEach(function(g){
+      if(g.isIntersecting){ g.target.classList.add('gor'); io.unobserve(g.target); }
+    });
+  },{rootMargin:'0px 0px -20% 0px',threshold:0.15});
+
+  /* Ikinci ag: bir oge ekrana tamamen girdiyse, ilk gozlemci tetiklemese bile acilir.
+     Boylece hicbir icerik gorunmez kalamaz. */
+  var io2=new IntersectionObserver(function(giris){
+    giris.forEach(function(g){
+      if(g.intersectionRatio>=0.98||g.boundingClientRect.top<0){
+        g.target.classList.add('gor'); io2.unobserve(g.target);
+      }
+    });
+  },{rootMargin:'0px',threshold:[0.98]});
+  hedefler.forEach(function(el){ io.observe(el); io2.observe(el); });
+
+  /* ekranin ustunde kalanlar hemen acilsin (kaydirmadan gorunenler) */
+  requestAnimationFrame(function(){
+    hedefler.forEach(function(el){
+      var r=el.getBoundingClientRect();
+      if(r.top<window.innerHeight*0.78) el.classList.add('gor');
+    });
+  });
+
+  /* --- 3 · kanit seridi sayaci --- */
+  var sayilar=document.querySelectorAll('.proof-in b');
+  if(sayilar.length){
+    var basladi=false;
+    var sio=new IntersectionObserver(function(g){
+      if(!g[0].isIntersecting||basladi) return;
+      basladi=true; sio.disconnect();
+      sayilar.forEach(function(b){
+        var ham=b.textContent, m=ham.match(/\d+/); if(!m) return;
+        var son=parseInt(m[0],10), kalan=ham.replace(m[0],''), t0=null, sure=900;
+        function adim(t){
+          if(t0===null) t0=t;
+          var o=Math.min(1,(t-t0)/sure);
+          var e=1-Math.pow(1-o,3);
+          b.textContent=Math.round(son*e)+kalan;
+          if(o<1) requestAnimationFrame(adim); else b.textContent=ham;
+        }
+        b.textContent='0'+kalan;
+        requestAnimationFrame(adim);
+      });
+    },{threshold:0.5});
+    sio.observe(sayilar[0].closest('.proof-in')||sayilar[0]);
+  }
+
+  /* --- son guvenlik agi: 2,5 sn sonra hâlâ gizli kalan ekrandaki bloklar acilir --- */
+  setTimeout(function(){
+    document.querySelectorAll('.rv:not(.gor),.rv-ic:not(.gor),.rule:not(.gor)').forEach(function(el){
+      var r=el.getBoundingClientRect();
+      if(r.top<window.innerHeight&&r.bottom>0) el.classList.add('gor');
+    });
+    /* hero: animasyon herhangi bir sebeple ilerlemediyse zorla acilir */
+    document.querySelectorAll('.hero .kicker,.hero .h1,.hero .sub,.hero .pull,.hero .ayrim,.hero .cta,.hero .proof').forEach(function(el){
+      if(getComputedStyle(el).opacity==='0'){ el.style.animation='none'; el.style.opacity='1'; el.style.transform='none'; }
+    });
+  },2500);
+  }
+})();
+</script>
+<script data-goatcounter="https://caglayancengel.goatcounter.com/count"
+        async src="sayac.js"></script>
+<script>
+/* ===== ZIYARET SAYACI · olay katmani · 30.08.2026 =====
+   Cerezsiz sayaca yalnizca "ne yapildi" bilgisi gider; girilen rakamlar GITMEZ.
+   Sayac bagli degilse bu kod hicbir sey yapmaz — istek de gitmez. */
+(function(){
+  function olay(yol, baslik){
+    try{
+      if(window.goatcounter && typeof window.goatcounter.count==='function'){
+        window.goatcounter.count({path:yol, title:baslik||yol, event:true});
+      }
+    }catch(e){}
+  }
+  window.__olay = olay;
+  var sayildi = {};
+  function birKez(anahtar, yol, baslik){
+    if(sayildi[anahtar]) return;
+    sayildi[anahtar]=1; olay(yol, baslik);
+  }
+
+  /* --- hesaplama araclari: hangi arac kullanildi (rakamlar gonderilmez) --- */
+  document.addEventListener('input', function(e){
+    var g=e.target;
+    if(!g || g.type!=='number') return;
+    var bolum=g.closest('section[id]');
+    var id = bolum ? bolum.id : 'bilinmeyen';
+    var ad = bolum ? (bolum.querySelector('h3,h2')||{}).textContent : '';
+    birKez('arac-'+id, 'arac/'+id, ('Araç kullanıldı: '+(ad||id)).trim().slice(0,90));
+  }, true);
+
+  /* --- olcut listesi: baslandi / tamamlandi --- */
+  var kutular=document.querySelectorAll('.olc input');
+  if(kutular.length){
+    kutular.forEach(function(k){
+      k.addEventListener('change', function(){
+        birKez('olcut-basladi','olcut/baslandi','Ölçüt listesi işaretlendi');
+        var n=[...kutular].filter(x=>x.checked).length;
+        if(n===kutular.length) birKez('olcut-tam','olcut/tamami-isaretli','Ölçüt: tamamı işaretli');
+      });
+    });
+  }
+
+  /* --- iletisim eylemleri --- */
+  document.addEventListener('click', function(e){
+    var a=e.target.closest && e.target.closest('a');
+    if(!a) return;
+    var h=a.getAttribute('href')||'';
+    if(h.indexOf('wa.me/')>-1){
+      var ar=a.getAttribute('data-arac');
+      if(ar) olay('iletisim/whatsapp-'+ar,'WhatsApp — '+ar+' aracından');
+      else   olay('iletisim/whatsapp','WhatsApp tıklandı');
+    }
+    else if(h.indexOf('tel:')===0)        olay('iletisim/telefon','Telefon tıklandı');
+    else if(h.indexOf('mailto:')===0)     olay('iletisim/eposta','E-posta tıklandı');
+    else if(h.indexOf('.vcf')>-1)         olay('kartvizit/rehbere-eklendi','Rehbere kaydet');
+    else if(h.indexOf('kart.html')>-1)    olay('kartvizit/sayfa','Dijital kartvizit');
+    else if(h.indexOf('instagram.com')>-1)olay('sosyal/instagram','Instagram');
+    else if(h.indexOf('linkedin.com')>-1) olay('sosyal/linkedin','LinkedIn');
+  }, true);
+})();
+</script>
+<script>
+(function(){
+  /* Ust soldaki marka baglantisi: ana sayfadayken yeniden yukleme yerine basa kaydirir.
+     Yeniden yuklemede tarayici eski kaydirma konumunu geri getiriyor ve baglanti
+     calismamis gibi gorunuyordu (iki dokunus sorunu). */
+  var anaSayfa = location.pathname === '/' || /\/index\.html$/.test(location.pathname);
+  if(!anaSayfa) return;
+  document.querySelectorAll('a.marka').forEach(function(a){
+    a.addEventListener('click', function(e){
+      e.preventDefault();
+      window.scrollTo({top:0, behavior:'smooth'});
+      if(location.hash) history.replaceState(null,'',location.pathname);
+    });
+  });
+})();
+
+</script>
+<script>
+/* Site artik cihaza kurulmuyor (Caglayan karari 02.09.2026): hicbir kopya
+   inmez. Once kurulmus olan service worker'i ve onbellegini temizler.
+   Yayildiktan sonra bu blok ve /sw.js kaldirilabilir. */
+if ('serviceWorker' in navigator) {
+  navigator.serviceWorker.getRegistrations()
+    .then(k => k.forEach(r => r.unregister()))
+    .catch(() => {});
+  if (window.caches) caches.keys().then(a => a.forEach(x => caches.delete(x))).catch(() => {});
+}
+</script>
+</body>
+</html>
