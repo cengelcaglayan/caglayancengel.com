@@ -1225,8 +1225,8 @@ footer .f-guv svg{width:15px;height:15px;flex:none;fill:none;stroke:#E6C97A;stro
         <div class="girdiler"><div class="gg">
           <div><label for="kh_bakiye">Kullanılan bakiye (TL)<br><span class="ipucu">faiz yalnız buna işler</span></label><input id="kh_bakiye" type="text" inputmode="decimal" value="400.000"></div>
           <div><label for="kh_limit">Limit (TL) · isteğe bağlı<br><span class="ipucu">yalnız kullanım oranı ve tahsis ücreti için</span></label><input id="kh_limit" type="text" inputmode="decimal" value=""></div>
-          <div><label for="kh_faiz">Yıllık faiz (%)</label><input id="kh_faiz" type="text" inputmode="decimal" value="51"></div>
-          <div><label for="kh_aylik">Aylık faiz (%)<br><span class="ipucu">bankanın söylediği oran buysa buraya girin</span></label><input id="kh_aylik" type="text" inputmode="decimal" value="4,25"></div>
+          <div><label for="kh_faiz">Yıllık faiz (%)</label><input id="kh_faiz" type="text" inputmode="decimal" value="48,96"></div>
+          <div><label for="kh_aylik">Aylık faiz (%)<br><span class="ipucu">bankanın söylediği oran buysa buraya girin</span></label><input id="kh_aylik" type="text" inputmode="decimal" value="4,08"></div>
           <div><label for="kh_ekle">Faiz hesaba eklenir<br><span class="ipucu">eklenen faize de faiz işler</span></label><select id="kh_ekle"><option value="ay">Her ay</option><option value="ceyrek">3 ayda bir</option><option value="yok">Eklenmez (basit faiz)</option></select></div>
           <div><label for="kh_bas">Başlangıç tarihi</label><input id="kh_bas" type="date"></div>
           <div><label for="kh_bit">Bitiş tarihi (dahil)<br><span class="ipucu">borç bu günün akşamı da hesapta kalıyorsa; o gün kapandıysa bir önceki günü girin</span></label><input id="kh_bit" type="date"></div>
@@ -1249,12 +1249,12 @@ footer .f-guv svg{width:15px;height:15px;flex:none;fill:none;stroke:#E6C97A;stro
     </div>
     <div class="ornek"><span class="et">Örnek hesap · sabit rakamlarla — sizin sonucunuz yukarıdaki araçta</span>
       <b>1.000.000 ₺</b> limitin ortalama <b>400.000 ₺</b>'si kullanılıyor, dönem
-      <b>30 gün</b>, aylık faiz <b>%4,25</b> (yıllık %51), BSMV <b>%5</b>: dönem faizi
-      <b>17.000 ₺</b>, BSMV <b>850 ₺</b>, toplam <b>17.850 ₺</b>. Faiz her ay hesaba eklendiği için faizin de faizi işler; yıllık gerçek maliyet
-      <b>%68,9</b> — nominal %51'in 17,9 puan üstü. Kullanım oranı <b>%40</b>.
+      <b>30 gün</b>, aylık faiz <b>%4,08</b> (yıllık %48,96), BSMV <b>%5</b>: dönem faizi
+      <b>16.320 ₺</b>, BSMV <b>816 ₺</b>, toplam <b>17.136 ₺</b>. Faiz her ay hesaba eklendiği için faizin de faizi işler; yıllık gerçek maliyet
+      <b>%65,4</b> — nominal %48,96'nın 16,5 puan üstü. Kullanım oranı <b>%40</b>.
       Aynı hesapta yasal tavandaki <b>2.000 ₺</b> yıllık limit tahsis ücreti
       (limitin <b>%0,20</b>'si) varsa dönem payı BSMV'siyle <b>175 ₺</b> eklenir,
-      toplam <b>18.025 ₺</b> olur ve yıllık maliyet <b>%69,4</b>'e çıkar. Tahsis
+      toplam <b>17.311 ₺</b> olur ve yıllık maliyet <b>%66</b>'ya çıkar. Tahsis
       ücreti limitin tamamı üzerinden alınır ama tavanı düşüktür: ilk tahsiste, limit
       artışında ve sizin istediğiniz yıllık yenilemede (revize) en çok %0,20.
       <span class="eylem"><b>Ne sorulur:</b> Bankaya sorun: “Tahsis ücreti limitin
@@ -2334,9 +2334,10 @@ function kmh(){
     +(fy/12).toLocaleString('tr-TR',{maximumFractionDigits:2})+' faizle '+TL(faiz)+' faiz ve '
     +TL(fBsmv)+' BSMV işler'+(tahsisPay?', tahsis ücretinin dönem payı '+TL(tahsisPay+tahsisBsmv):'')
     +'; toplam '+TL(toplam)+'. '+y;
-  /* TCMB azami KMH akdi faizi aylik %4,25 (1.1.2026'dan). Is Bankasi ticari KMH
-     ilani da %4,25 (olculdu 23.09.2026). Guncellik nobeti bu orani izler. */
-  const KMH_TAVAN=4.25;
+  /* TCMB azami KMH akdi faizi aylik %4,08 (1.12.2026'dan; onceki %4,25).
+     Kaynak: TCMB 'Kredi Karti Islemlerinde Uygulanacak Azami Faiz Oranlari'
+     tablosu, 1/12/2026 satiri. Guncellik nobeti bu orani izler. */
+  const KMH_TAVAN=4.08;
   if(fy/12>KMH_TAVAN+0.001) y+=' Dikkat: aylık %'+(fy/12).toLocaleString('tr-TR',{maximumFractionDigits:2})
     +' TCMB\'nin KMH için ilan ettiği azami aylık %'+KMH_TAVAN.toLocaleString('tr-TR')+' faizin üstünde.';
   if(L&&tahsis>L*0.002+0.5) y+=' Dikkat: tahsis ücreti / limit = %'
